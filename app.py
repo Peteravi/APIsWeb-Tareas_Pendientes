@@ -7,6 +7,8 @@ import sys
 from datetime import datetime
 import atexit
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 # Configuración de la conexión a MongoDB
